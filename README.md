@@ -145,7 +145,7 @@ This repository is licensed under Apache 2.0. AIRS-3D adapts the Code-as-Room im
 
 ## Citation
 
-Draft citation for the AIRS-3D project page. The public URL will be added at release.
+If you use AIRS-3D in your work, please cite the project page.
 
 ```bibtex
 @misc{airs3d2026,
@@ -153,7 +153,7 @@ Draft citation for the AIRS-3D project page. The public URL will be added at rel
   author       = {Wang, Yujin and Lian, Zhuming},
   year         = {2026},
   howpublished = {Research project page},
-  url          = {<public AIRS-3D project URL>}
+  url          = {https://iimmortall.github.io/AIRS-3D}
 }
 ```
 
