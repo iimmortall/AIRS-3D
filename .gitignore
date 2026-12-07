@@ -1,0 +1,37 @@
+# Python and packaging
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.local.json
+/.agent/
+/.agents/
+/.aws/
+/.codex/
+/pipeline_config.json
+/example/pipeline_config.json
+
+# Scene generation, rendering, and evaluation outputs
+runs/
+run_[0-9]*/
+pipeline_output/
+output/
+generated_images/
+/image_prompt_gen/generated_prompts.json
+agent_memory.jsonl
+*.log
+*.blend[0-9]*
+
+# Operating system metadata
+.DS_Store
+Thumbs.db

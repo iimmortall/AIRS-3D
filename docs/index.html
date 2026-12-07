@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AIRS-3D generates editable indoor 3D scenes in Blender and evaluates navigation, accessibility, and physical plausibility for robotics.">
+  <meta name="theme-color" content="#f7f8f4">
+  <title>Agentic Indoor 3D Scene Generation for Robotics | AIRS-3D</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="shell navigation" aria-label="Main navigation">
+      <a class="wordmark" href="#top"><span class="mark" aria-hidden="true"></span>AIRS-3D</a>
+      <div class="nav-links">
+        <a href="#method">Method</a>
+        <a href="#videos">Videos</a>
+        <a href="#demos">Demos</a>
+        <a href="#evaluation">Evaluation</a>
+        <a href="#citation">Citation</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="shell hero" id="top" aria-labelledby="title">
+      <div class="hero-copy">
+        <h1 id="title">Agentic Indoor<br class="desktop-break"> 3D Scene Generation<br class="desktop-break"> for Robotics</h1>
+        <p>Build furnished Blender rooms from text or top-down images. Plan where furniture goes, leave room for a robot to move, and check that it can reach doors, drawers, and controls.</p>
+        <div class="actions">
+          <a class="button primary" href="#videos">Watch scene videos</a>
+          <a class="button secondary" href="#evaluation">View evaluation</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/kitchen-dining-lounge.webp" width="1400" height="1000" fetchpriority="high" alt="Cutaway of a furnished home with a lounge and bookcase, a dining table with six chairs, and a kitchen island">
+        <figcaption><strong>Kitchen, dining and lounge</strong><span>Based on SceneEval-100 · 049</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="snapshot" aria-labelledby="snapshot-title">
+      <div class="shell snapshot-layout">
+        <h2 id="snapshot-title">SceneEval-100</h2>
+        <dl>
+          <div><dt>Scenes meeting all targets</dt><dd>100<span>/100</span></dd></div>
+          <div><dt>Mean object accessibility</dt><dd>99.74<span>%</span></dd></div>
+          <div><dt>Lowest robot navigation score</dt><dd>99.01<span>%</span></dd></div>
+          <div><dt>Device checks passed</dt><dd>150<span>/150</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="shell section" id="method" aria-labelledby="method-title">
+      <div class="section-header">
+        <h2 id="method-title">The generation loop</h2>
+        <p>The agent turns a room brief or top-down image into a furnished layout. It checks robot access on the Blender meshes and uses the results to guide revisions.</p>
+      </div>
+      <ol class="workflow">
+        <li><h3>Plan</h3><p>Map a description or reference image to room zones, furniture, support surfaces, and access clearances.</p></li>
+        <li><h3>Build</h3><p>Assemble editable Blender geometry with tabletop objects, materials, and articulated furniture.</p></li>
+        <li><h3>Evaluate</h3><p>Measure accessibility, navigation, collisions, support, and boundary compliance on the generated geometry.</p></li>
+        <li><h3>Revise</h3><p>Send failed checks, affected objects, and inaccessible areas back to the planner. Rebuild, rescore, and select the best eligible attempt.</p></li>
+      </ol>
+    </section>
+
+    <section class="shell section" id="videos" aria-labelledby="videos-title">
+      <div class="section-header">
+        <h2 id="videos-title">Scene videos</h2>
+        <p>Each Blender render sweeps across a furnished layout, then moves in to show how a door or drawer opens.</p>
+      </div>
+      <div class="video-gallery">
+        <figure class="video-card">
+          <video controls playsinline preload="none" poster="assets/videos/kitchen-poster.webp" width="960" height="600" aria-label="Kitchen, dining and lounge, with a wine cooler door opening and closing" aria-describedby="kitchen-video-caption">
+            <source src="assets/videos/kitchen-dining-lounge.mp4" type="video/mp4">
+          </video>
+          <figcaption id="kitchen-video-caption"><strong>Kitchen, dining and lounge</strong><span>Hinged wine cooler</span></figcaption>
+        </figure>
+        <figure class="video-card">
+          <video controls playsinline preload="none" poster="assets/videos/study-poster.webp" width="960" height="600" aria-label="Bedroom and study, with a bedside drawer sliding open and closed" aria-describedby="study-video-caption">
+            <source src="assets/videos/bedroom-study.mp4" type="video/mp4">
+          </video>
+          <figcaption id="study-video-caption"><strong>Bedroom and study</strong><span>Sliding bedside drawer</span></figcaption>
+        </figure>
+        <figure class="video-card">
+          <video controls playsinline preload="none" poster="assets/videos/apartment-poster.webp" width="960" height="600" aria-label="Three-room apartment, with a bathroom vanity drawer sliding open and closed" aria-describedby="apartment-video-caption">
+            <source src="assets/videos/apartment-suite.mp4" type="video/mp4">
+          </video>
+          <figcaption id="apartment-video-caption"><strong>Apartment suite</strong><span>Sliding vanity drawer</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="shell section" id="demos" aria-labelledby="demos-title">
+      <div class="section-header">
+        <h2 id="demos-title">Furnished scene demos</h2>
+        <p>These three layouts adapt higher-difficulty SceneEval-100 prompts. They use compact rooms, defined activity areas, and functional furniture with editable controls.</p>
+      </div>
+      <div class="demo-switcher" data-switcher>
+        <div class="demo-tabs" data-switcher-controls hidden>
+          <button type="button" id="tab-kitchen" aria-controls="demo-kitchen">Kitchen, dining and lounge</button>
+          <button type="button" id="tab-study" aria-controls="demo-study">Bedroom and study</button>
+          <button type="button" id="tab-apartment" aria-controls="demo-apartment">Apartment suite</button>
+        </div>
+
+        <article class="demo-panel" id="demo-kitchen">
+          <div class="demo-media pose-switcher">
+            <fieldset class="pose-control">
+              <legend>Kitchen views</legend>
+              <label><input type="radio" name="kitchen-view" value="room" checked> Entire layout</label>
+              <label><input type="radio" name="kitchen-view" value="closed"> Cooler closed</label>
+              <label><input type="radio" name="kitchen-view" value="open"> Cooler open</label>
+            </fieldset>
+            <img class="pose-image pose-room" src="assets/kitchen-dining-lounge.webp" width="1400" height="1000" loading="lazy" alt="A furnished living room, dining room, and kitchen with aligned passageways">
+            <img class="pose-image pose-closed" src="assets/cooler-closed.webp" width="1120" height="770" loading="lazy" alt="The kitchen wine cooler with its hinged door closed">
+            <img class="pose-image pose-open" src="assets/cooler-open.webp" width="1120" height="770" loading="lazy" alt="The kitchen wine cooler with its hinged door open beside the counter">
+          </div>
+          <div class="demo-copy">
+            <p class="metadata">Based on SceneEval-100 · 049</p>
+            <h3>Kitchen, dining and lounge</h3>
+            <p>A six-seat dining table sits between the lounge and the kitchen. Stools line the island, while a clear route along the front connects the three zones. The wine cooler has a hinged door and the sideboard has a sliding drawer.</p>
+            <dl class="demo-stats">
+              <div><dt>Connected zones</dt><dd>3</dd></div>
+              <div><dt>Distinct assets</dt><dd>61</dd></div>
+            </dl>
+            <div class="demo-links"><a class="text-link" href="assets/scene-049.blend" download>Blender scene</a><a class="text-link" href="demos/plan-049.json">Room plan</a></div>
+          </div>
+        </article>
+
+        <article class="demo-panel" id="demo-study">
+          <div class="demo-media pose-switcher">
+            <fieldset class="pose-control">
+              <legend>Bedroom views</legend>
+              <label><input type="radio" name="study-view" value="room" checked> Entire layout</label>
+              <label><input type="radio" name="study-view" value="closed"> Drawer closed</label>
+              <label><input type="radio" name="study-view" value="open"> Drawer open</label>
+            </fieldset>
+            <img class="pose-image pose-room" src="assets/bedroom-study.webp" width="1400" height="1000" loading="lazy" alt="Compact furnished bedroom with a made bed, study desk, bookshelf, rugs, and storage">
+            <img class="pose-image pose-closed" src="assets/drawer-closed.webp" width="1120" height="770" loading="lazy" alt="Bedside drawer closed next to a bed">
+            <img class="pose-image pose-open" src="assets/drawer-open.webp" width="1120" height="770" loading="lazy" alt="Bedside drawer pulled open next to the bed">
+          </div>
+          <div class="demo-copy">
+            <p class="metadata">Based on SceneEval-100 · 041</p>
+            <h3>Bedroom and study</h3>
+            <p>Storage boxes fit under the bed, books and games sit on shelves and tables, and the monitor, keyboard, mouse and lamp share the desk. The bedside drawer opens into the aisle between the bed and wardrobe.</p>
+            <dl class="demo-stats">
+              <div><dt>Room size</dt><dd>5.65 × 4.75 m</dd></div>
+              <div><dt>Distinct assets</dt><dd>37</dd></div>
+            </dl>
+            <div class="demo-links"><a class="text-link" href="assets/scene-041.blend" download>Blender scene</a><a class="text-link" href="demos/plan-041.json">Room plan</a></div>
+          </div>
+        </article>
+
+        <article class="demo-panel" id="demo-apartment">
+          <figure class="demo-media">
+            <img src="assets/apartment-suite.webp" width="1400" height="1000" loading="lazy" alt="Three-room apartment cutaway with a furnished bedroom, lounge and bathroom">
+          </figure>
+          <div class="demo-copy">
+            <p class="metadata">Based on SceneEval-100 · 099</p>
+            <h3>Apartment suite</h3>
+            <p>Doorways connect a bedroom and writing desk, a lounge with a furnished coffee table, and a bathroom. The vanity, wardrobe and bedroom storage have animated drawers.</p>
+            <dl class="demo-stats">
+              <div><dt>Connected rooms</dt><dd>3</dd></div>
+              <div><dt>Distinct assets</dt><dd>45</dd></div>
+            </dl>
+            <div class="demo-links"><a class="text-link" href="assets/scene-099.blend" download>Blender scene</a><a class="text-link" href="demos/plan-099.json">Room plan</a></div>
+          </div>
+        </article>
+      </div>
+      <p class="demo-note">The gallery uses hand-refined layouts derived from the listed prompts. In Blender, play frames 1–41 to inspect the furniture motion. The benchmark below covers its own 100 evaluated layouts.</p>
+    </section>
+
+    <section class="shell section evaluation" id="evaluation" aria-labelledby="evaluation-title">
+      <div class="section-header">
+        <h2 id="evaluation-title">SceneEval-100 results</h2>
+        <p>We evaluated the final meshes for the 100 annotated scene descriptions, with IDs 0–99. Every scene met the applicable thresholds after refinement.</p>
+      </div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="SceneEval-100 results table">
+        <table>
+          <thead><tr><th scope="col">Metric</th><th scope="col">Target</th><th scope="col">Mean</th><th scope="col">Worst scene</th><th scope="col">Passed</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Object accessibility <span>ACC</span></th><td>≥ 90%</td><td>99.74%</td><td>90.00%</td><td>100/100</td></tr>
+            <tr><th scope="row">Scene navigability <span>NAV</span></th><td>≥ 98%</td><td>99.999%</td><td>99.99%</td><td>100/100</td></tr>
+            <tr><th scope="row">Robot navigation <span>0.50 m footprint</span></th><td>≥ 98%</td><td>99.97%</td><td>99.01%</td><td>100/100</td></tr>
+            <tr><th scope="row">Object collision rate <span>COL</span></th><td>≤ 5%</td><td>0.00%</td><td>0.00%</td><td>100/100</td></tr>
+            <tr><th scope="row">Object support <span>SUP</span></th><td>≥ 95%</td><td>100.00%</td><td>100.00%</td><td>100/100</td></tr>
+            <tr><th scope="row">Objects out of bounds <span>OOB</span></th><td>≤ 5%</td><td>0.00%</td><td>0.00%</td><td>100/100</td></tr>
+            <tr><th scope="row">Distinct mesh assets</th><td>≥ 50</td><td>50</td><td>50</td><td>100/100</td></tr>
+            <tr><th scope="row">Device operation <span>ACC_OP</span></th><td>≥ 90%</td><td>100.00%</td><td>100.00%</td><td>66/66</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="evaluation-notes">
+        <div>
+          <h3>Protocol</h3>
+          <p>ACC and SUP apply SceneEval geometry checks to declared functional sides and support types. The 0.50&nbsp;m robot check measures reachability from a specified spawn.</p>
+          <p>Device checks passed for all 150 declared operations in 66 scenes. They cover geometric approach and Blender control motion. Manipulator dynamics and grasp execution remain outside this evaluation.</p>
+        </div>
+        <div>
+          <h3>Asset count and run provenance</h3>
+          <p>Each scene includes 50 assets, with 42.09 supplemental assets on average. The declared-category count agreement with the benchmark annotations was 76.63%.</p>
+          <p>The reported run used authored procedural layouts and revisions on the same benchmark cases. The API-driven generation and repair path remains to be evaluated end to end.</p>
+        </div>
+      </div>
+      <div class="actions evaluation-links">
+        <a class="button primary" href="data/sceneeval-100.csv" download>Download per-scene scores</a>
+        <a class="button secondary" href="data/sceneeval-100-summary.json">View aggregate data</a>
+      </div>
+    </section>
+
+    <section class="shell section" id="citation" aria-labelledby="citation-title">
+      <div class="section-header">
+        <h2 id="citation-title">Citation</h2>
+        <p>Draft citation for the AIRS-3D project page. The public URL will be added at release.</p>
+      </div>
+      <pre class="citation-code"><code id="project-bibtex">@misc{airs3d2026,
+  title        = {{AIRS-3D}: Agentic Indoor 3D Scene Generation for Robotics},
+  author       = {Wang, Yujin and Lian, Zhuming},
+  year         = {2026},
+  howpublished = {Research project page},
+  url          = {&lt;public AIRS-3D project URL&gt;}
+}</code></pre>
+      <div class="actions citation-actions">
+        <button class="button secondary" type="button" id="copy-bibtex" hidden>Copy BibTeX</button>
+        <span id="citation-status" role="status"></span>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-content"><a class="wordmark" href="#top"><span class="mark" aria-hidden="true"></span>AIRS-3D</a><span>Agentic scene construction for robotics</span></div>
+  </footer>
+</body>
+</html>

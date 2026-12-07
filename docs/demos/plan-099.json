@@ -1,0 +1,954 @@
+{
+  "source_id": 99,
+  "title": "Bedroom, lounge and bathroom",
+  "size": [
+    11.1,
+    5.1,
+    2.65
+  ],
+  "spawn": [
+    0.06,
+    -1.9
+  ],
+  "window_x": -0.45,
+  "partitions": [
+    [
+      -1.55,
+      -1.57
+    ],
+    [
+      2.45,
+      -1.53
+    ]
+  ],
+  "assets": [
+    {
+      "id": "double_bed",
+      "category": "double_bed",
+      "shape": "bed",
+      "size": [
+        1.4,
+        1.98,
+        0.87
+      ],
+      "position": [
+        -4.17,
+        1.04,
+        0
+      ],
+      "yaw": 0,
+      "color": "teal",
+      "sides": [
+        "front",
+        "left",
+        "right"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "nightstand_1",
+      "category": "nightstand_1",
+      "shape": "cabinet",
+      "size": [
+        0.46,
+        0.46,
+        0.59
+      ],
+      "position": [
+        -3.65,
+        -1.65,
+        0
+      ],
+      "yaw": 180,
+      "color": "wood",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground",
+      "action": "slide"
+    },
+    {
+      "id": "bedside_clock",
+      "category": "bedside_clock",
+      "shape": "cylinder",
+      "size": [
+        0.11,
+        0.11,
+        0.1
+      ],
+      "position": [
+        -3.65,
+        -1.62,
+        0.59
+      ],
+      "yaw": 180,
+      "color": "accent",
+      "sides": [],
+      "mount": "object",
+      "parent": "nightstand_1"
+    },
+    {
+      "id": "nightstand_2",
+      "category": "nightstand_2",
+      "shape": "cabinet",
+      "size": [
+        0.46,
+        0.46,
+        0.59
+      ],
+      "position": [
+        -3.2,
+        1.64,
+        0
+      ],
+      "yaw": 0,
+      "color": "wood",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground",
+      "action": "slide"
+    },
+    {
+      "id": "bedside_candle",
+      "category": "bedside_candle",
+      "shape": "cylinder",
+      "size": [
+        0.11,
+        0.11,
+        0.1
+      ],
+      "position": [
+        -3.2,
+        1.61,
+        0.59
+      ],
+      "yaw": 0,
+      "color": "accent",
+      "sides": [],
+      "mount": "object",
+      "parent": "nightstand_2"
+    },
+    {
+      "id": "writing_desk",
+      "category": "writing_desk",
+      "shape": "table",
+      "size": [
+        1.1,
+        0.58,
+        0.75
+      ],
+      "position": [
+        -2.27,
+        2.19,
+        0
+      ],
+      "yaw": 0,
+      "color": "wood",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "table_lamp",
+      "category": "table_lamp",
+      "shape": "lamp",
+      "size": [
+        0.19,
+        0.19,
+        0.42
+      ],
+      "position": [
+        -1.95,
+        2.1,
+        0.75
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "writing_desk"
+    },
+    {
+      "id": "journaling_book",
+      "category": "journaling_book",
+      "shape": "box",
+      "size": [
+        0.25,
+        0.18,
+        0.035
+      ],
+      "position": [
+        -2.52,
+        2.113,
+        0.75
+      ],
+      "yaw": 0,
+      "color": "blue",
+      "sides": [],
+      "mount": "object",
+      "parent": "writing_desk"
+    },
+    {
+      "id": "desk_chair",
+      "category": "desk_chair",
+      "shape": "chair",
+      "size": [
+        0.42,
+        0.47,
+        0.82
+      ],
+      "position": [
+        -2.13,
+        1.43,
+        0
+      ],
+      "yaw": 180,
+      "color": "teal",
+      "sides": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "wardrobe",
+      "category": "wardrobe",
+      "shape": "cabinet",
+      "size": [
+        1.11,
+        0.51,
+        1.77
+      ],
+      "position": [
+        -5.18,
+        -1.13,
+        0
+      ],
+      "yaw": 90,
+      "color": "wood",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground",
+      "action": "slide"
+    },
+    {
+      "id": "painting",
+      "category": "painting",
+      "shape": "box",
+      "size": [
+        0.79,
+        0.043,
+        0.53
+      ],
+      "position": [
+        -4.24,
+        2.527,
+        1.58
+      ],
+      "yaw": 0,
+      "color": "accent",
+      "sides": [],
+      "mount": "wall"
+    },
+    {
+      "id": "lounge_rug",
+      "category": "lounge_rug",
+      "shape": "box",
+      "size": [
+        2.09,
+        1.34,
+        0.012
+      ],
+      "position": [
+        0.15,
+        0.77,
+        0
+      ],
+      "yaw": 0,
+      "color": "accent",
+      "sides": [],
+      "mount": "ground"
+    },
+    {
+      "id": "lounge_sofa",
+      "category": "lounge_sofa",
+      "shape": "sofa",
+      "size": [
+        2.14,
+        0.79,
+        0.83
+      ],
+      "position": [
+        0.21,
+        2.03,
+        0
+      ],
+      "yaw": 0,
+      "color": "teal",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "lounge_coffee_table",
+      "category": "lounge_coffee_table",
+      "shape": "table",
+      "size": [
+        1.19,
+        0.56,
+        0.44
+      ],
+      "position": [
+        0.15,
+        0.79,
+        0.012
+      ],
+      "yaw": 0,
+      "color": "wood",
+      "sides": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "mount": "object",
+      "parent": "lounge_rug"
+    },
+    {
+      "id": "lounge_puzzle_1",
+      "category": "lounge_puzzle_1",
+      "shape": "box",
+      "size": [
+        0.16,
+        0.18,
+        0.04
+      ],
+      "position": [
+        -0.19999999999999998,
+        0.7000000000000001,
+        0.452
+      ],
+      "yaw": 0,
+      "color": "blue",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_coffee_table"
+    },
+    {
+      "id": "lounge_puzzle_2",
+      "category": "lounge_puzzle_2",
+      "shape": "box",
+      "size": [
+        0.16,
+        0.18,
+        0.04
+      ],
+      "position": [
+        0.06999999999999999,
+        0.7000000000000001,
+        0.452
+      ],
+      "yaw": 0,
+      "color": "teal",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_coffee_table"
+    },
+    {
+      "id": "lounge_puzzle_3",
+      "category": "lounge_puzzle_3",
+      "shape": "box",
+      "size": [
+        0.16,
+        0.18,
+        0.04
+      ],
+      "position": [
+        0.39,
+        0.7000000000000001,
+        0.452
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_coffee_table"
+    },
+    {
+      "id": "coaster_1",
+      "category": "coaster_1",
+      "shape": "cylinder",
+      "size": [
+        0.09,
+        0.09,
+        0.017
+      ],
+      "position": [
+        -0.1,
+        0.93,
+        0.452
+      ],
+      "yaw": 0,
+      "color": "accent",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_coffee_table"
+    },
+    {
+      "id": "coaster_2",
+      "category": "coaster_2",
+      "shape": "cylinder",
+      "size": [
+        0.09,
+        0.09,
+        0.017
+      ],
+      "position": [
+        0.21,
+        0.93,
+        0.452
+      ],
+      "yaw": 0,
+      "color": "accent",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_coffee_table"
+    },
+    {
+      "id": "coaster_3",
+      "category": "coaster_3",
+      "shape": "cylinder",
+      "size": [
+        0.09,
+        0.09,
+        0.017
+      ],
+      "position": [
+        0.5,
+        0.93,
+        0.452
+      ],
+      "yaw": 0,
+      "color": "accent",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_coffee_table"
+    },
+    {
+      "id": "lounge_bookshelf",
+      "category": "lounge_bookshelf",
+      "shape": "shelf",
+      "size": [
+        1.22,
+        0.36,
+        1.45
+      ],
+      "position": [
+        2.09,
+        1.45,
+        0
+      ],
+      "yaw": -90,
+      "color": "wood",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground",
+      "levels": [
+        0.37,
+        0.78,
+        1.13
+      ]
+    },
+    {
+      "id": "library_1_books_1",
+      "category": "library_1_books_1",
+      "shape": "box",
+      "size": [
+        0.135,
+        0.137,
+        0.178
+      ],
+      "position": [
+        2.08,
+        1.75,
+        0.37
+      ],
+      "yaw": -90,
+      "color": "accent",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_bookshelf"
+    },
+    {
+      "id": "library_1_box_2",
+      "category": "library_1_box_2",
+      "shape": "box",
+      "size": [
+        0.13,
+        0.158,
+        0.09
+      ],
+      "position": [
+        2.08,
+        1.5699999999999998,
+        0.37
+      ],
+      "yaw": -90,
+      "color": "teal",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_bookshelf"
+    },
+    {
+      "id": "library_1_pot_3",
+      "category": "library_1_pot_3",
+      "shape": "cylinder",
+      "size": [
+        0.105,
+        0.105,
+        0.132
+      ],
+      "position": [
+        2.08,
+        1.3599999999999999,
+        0.37
+      ],
+      "yaw": -90,
+      "color": "blue",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_bookshelf"
+    },
+    {
+      "id": "library_1_journal_4",
+      "category": "library_1_journal_4",
+      "shape": "box",
+      "size": [
+        0.146,
+        0.173,
+        0.052
+      ],
+      "position": [
+        2.08,
+        1.16,
+        0.37
+      ],
+      "yaw": -90,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_bookshelf"
+    },
+    {
+      "id": "library_2_box_1",
+      "category": "library_2_box_1",
+      "shape": "box",
+      "size": [
+        0.13,
+        0.158,
+        0.09
+      ],
+      "position": [
+        2.08,
+        1.75,
+        0.78
+      ],
+      "yaw": -90,
+      "color": "teal",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_bookshelf"
+    },
+    {
+      "id": "library_2_pot_2",
+      "category": "library_2_pot_2",
+      "shape": "cylinder",
+      "size": [
+        0.105,
+        0.105,
+        0.132
+      ],
+      "position": [
+        2.08,
+        1.5699999999999998,
+        0.78
+      ],
+      "yaw": -90,
+      "color": "blue",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_bookshelf"
+    },
+    {
+      "id": "library_2_journal_3",
+      "category": "library_2_journal_3",
+      "shape": "box",
+      "size": [
+        0.146,
+        0.173,
+        0.052
+      ],
+      "position": [
+        2.08,
+        1.3599999999999999,
+        0.78
+      ],
+      "yaw": -90,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_bookshelf"
+    },
+    {
+      "id": "library_2_books_4",
+      "category": "library_2_books_4",
+      "shape": "box",
+      "size": [
+        0.135,
+        0.137,
+        0.178
+      ],
+      "position": [
+        2.08,
+        1.16,
+        0.78
+      ],
+      "yaw": -90,
+      "color": "accent",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_bookshelf"
+    },
+    {
+      "id": "library_3_pot_1",
+      "category": "library_3_pot_1",
+      "shape": "cylinder",
+      "size": [
+        0.105,
+        0.105,
+        0.132
+      ],
+      "position": [
+        2.08,
+        1.75,
+        1.13
+      ],
+      "yaw": -90,
+      "color": "blue",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_bookshelf"
+    },
+    {
+      "id": "library_3_journal_2",
+      "category": "library_3_journal_2",
+      "shape": "box",
+      "size": [
+        0.146,
+        0.173,
+        0.052
+      ],
+      "position": [
+        2.08,
+        1.5699999999999998,
+        1.13
+      ],
+      "yaw": -90,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_bookshelf"
+    },
+    {
+      "id": "library_3_books_3",
+      "category": "library_3_books_3",
+      "shape": "box",
+      "size": [
+        0.135,
+        0.137,
+        0.178
+      ],
+      "position": [
+        2.08,
+        1.3599999999999999,
+        1.13
+      ],
+      "yaw": -90,
+      "color": "accent",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_bookshelf"
+    },
+    {
+      "id": "library_3_box_4",
+      "category": "library_3_box_4",
+      "shape": "box",
+      "size": [
+        0.13,
+        0.158,
+        0.09
+      ],
+      "position": [
+        2.08,
+        1.16,
+        1.13
+      ],
+      "yaw": -90,
+      "color": "teal",
+      "sides": [],
+      "mount": "object",
+      "parent": "lounge_bookshelf"
+    },
+    {
+      "id": "lounge_floor_lamp",
+      "category": "lounge_floor_lamp",
+      "shape": "lamp",
+      "size": [
+        0.32,
+        0.32,
+        1.39
+      ],
+      "position": [
+        -1.19,
+        2.17,
+        0
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "ground"
+    },
+    {
+      "id": "lounge_plant",
+      "category": "lounge_plant",
+      "shape": "plant",
+      "size": [
+        0.38,
+        0.38,
+        0.7
+      ],
+      "position": [
+        1.89,
+        0.46,
+        0
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "ground"
+    },
+    {
+      "id": "bath_tub",
+      "category": "bath_tub",
+      "shape": "tub",
+      "size": [
+        1.5,
+        0.71,
+        0.52
+      ],
+      "position": [
+        4.64,
+        2.12,
+        0
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [
+        "front",
+        "left",
+        "right"
+      ],
+      "mount": "ground",
+      "action": "turn"
+    },
+    {
+      "id": "bath_vanity",
+      "category": "bath_vanity",
+      "shape": "cabinet",
+      "size": [
+        1.47,
+        0.49,
+        0.84
+      ],
+      "position": [
+        2.93,
+        1.17,
+        0
+      ],
+      "yaw": 90,
+      "color": "teal",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground",
+      "action": "slide"
+    },
+    {
+      "id": "vanity_sink_1",
+      "category": "vanity_sink_1",
+      "shape": "tub",
+      "size": [
+        0.42,
+        0.34,
+        0.12
+      ],
+      "position": [
+        2.93,
+        0.7799999999999999,
+        0.84
+      ],
+      "yaw": 90,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "bath_vanity"
+    },
+    {
+      "id": "vanity_sink_2",
+      "category": "vanity_sink_2",
+      "shape": "tub",
+      "size": [
+        0.42,
+        0.34,
+        0.12
+      ],
+      "position": [
+        2.93,
+        1.54,
+        0.84
+      ],
+      "yaw": 90,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "bath_vanity"
+    },
+    {
+      "id": "hand_soap",
+      "category": "hand_soap",
+      "shape": "cylinder",
+      "size": [
+        0.09,
+        0.09,
+        0.13
+      ],
+      "position": [
+        2.83,
+        1.19,
+        0.84
+      ],
+      "yaw": 90,
+      "color": "accent",
+      "sides": [],
+      "mount": "object",
+      "parent": "bath_vanity"
+    },
+    {
+      "id": "toiletry_jar",
+      "category": "toiletry_jar",
+      "shape": "cylinder",
+      "size": [
+        0.12,
+        0.11,
+        0.14
+      ],
+      "position": [
+        3.0300000000000002,
+        1.0899999999999999,
+        0.84
+      ],
+      "yaw": 90,
+      "color": "blue",
+      "sides": [],
+      "mount": "object",
+      "parent": "bath_vanity"
+    },
+    {
+      "id": "bath_mirror",
+      "category": "bath_mirror",
+      "shape": "box",
+      "size": [
+        1.11,
+        0.039,
+        0.68
+      ],
+      "position": [
+        2.53,
+        1.15,
+        1.27
+      ],
+      "yaw": 90,
+      "color": "blue",
+      "sides": [],
+      "mount": "wall"
+    },
+    {
+      "id": "bath_toilet",
+      "category": "bath_toilet",
+      "shape": "toilet",
+      "size": [
+        0.52,
+        0.66,
+        0.56
+      ],
+      "position": [
+        5.08,
+        0.48,
+        0
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground",
+      "action": "press"
+    },
+    {
+      "id": "towel_basket",
+      "category": "towel_basket",
+      "shape": "cylinder",
+      "size": [
+        0.39,
+        0.39,
+        0.42
+      ],
+      "position": [
+        4.14,
+        0.48,
+        0
+      ],
+      "yaw": 0,
+      "color": "wood",
+      "sides": [],
+      "mount": "ground"
+    },
+    {
+      "id": "folded_towel",
+      "category": "folded_towel",
+      "shape": "box",
+      "size": [
+        0.25,
+        0.205,
+        0.066
+      ],
+      "position": [
+        4.14,
+        0.48,
+        0.42
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "towel_basket"
+    }
+  ]
+}

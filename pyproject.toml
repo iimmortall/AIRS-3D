@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "airs3d"
+version = "0.1.0"
+description = "Agentic indoor 3D scene generation and geometry evaluation for robotics"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = ["Pillow", "requests"]
+
+[project.optional-dependencies]
+image = ["langchain-core", "langchain-openai", "openai"]
+eval = ["numpy", "trimesh", "scipy", "rtree", "embreex", "python-fcl", "opencv-python-headless", "matplotlib", "pydantic", "PyYAML", "omegaconf"]
+
+[project.scripts]
+airs3d = "airs3d.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["airs3d", "agent_utils*", "agent_prompt", "image_prompt_gen"]
+namespaces = false
+
+[tool.setuptools.package-data]
+agent_prompt = ["Stage*"]
+image_prompt_gen = ["generated_prompts_example.json"]

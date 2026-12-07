@@ -1,0 +1,1315 @@
+{
+  "source_id": 49,
+  "title": "Kitchen, dining and lounge",
+  "size": [
+    12.8,
+    5.2,
+    2.65
+  ],
+  "spawn": [
+    0.06,
+    -1.9500000000000002
+  ],
+  "window_x": -4.67,
+  "partitions": [
+    [
+      -2.05,
+      -1.53
+    ],
+    [
+      2.05,
+      -1.53
+    ]
+  ],
+  "assets": [
+    {
+      "id": "lounge_rug",
+      "category": "lounge_rug",
+      "shape": "box",
+      "size": [
+        2.1,
+        1.77,
+        0.014
+      ],
+      "position": [
+        -4.44,
+        0.71,
+        0
+      ],
+      "yaw": 0,
+      "color": "teal",
+      "sides": [],
+      "mount": "ground"
+    },
+    {
+      "id": "sectional_sofa",
+      "category": "sectional_sofa",
+      "shape": "sofa",
+      "size": [
+        2.2,
+        0.82,
+        0.85
+      ],
+      "position": [
+        -5.88,
+        0.68,
+        0
+      ],
+      "yaw": 90,
+      "color": "teal",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "rectangular_coffee_table",
+      "category": "rectangular_coffee_table",
+      "shape": "table",
+      "size": [
+        1.1,
+        0.64,
+        0.43
+      ],
+      "position": [
+        -4.43,
+        0.68,
+        0.014
+      ],
+      "yaw": 90,
+      "color": "wood",
+      "sides": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "mount": "object",
+      "parent": "lounge_rug"
+    },
+    {
+      "id": "serving_tray",
+      "category": "serving_tray",
+      "shape": "box",
+      "size": [
+        0.34,
+        0.22,
+        0.028
+      ],
+      "position": [
+        -4.43,
+        0.5,
+        0.444
+      ],
+      "yaw": 90,
+      "color": "dark",
+      "sides": [],
+      "mount": "object",
+      "parent": "rectangular_coffee_table"
+    },
+    {
+      "id": "folded_napkins",
+      "category": "folded_napkins",
+      "shape": "box",
+      "size": [
+        0.15,
+        0.12,
+        0.026
+      ],
+      "position": [
+        -4.43,
+        0.5,
+        0.47200000000000003
+      ],
+      "yaw": 90,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "serving_tray"
+    },
+    {
+      "id": "ceramic_bowl",
+      "category": "ceramic_bowl",
+      "shape": "cylinder",
+      "size": [
+        0.15,
+        0.15,
+        0.09
+      ],
+      "position": [
+        -4.47,
+        0.99,
+        0.444
+      ],
+      "yaw": 90,
+      "color": "accent",
+      "sides": [],
+      "mount": "object",
+      "parent": "rectangular_coffee_table"
+    },
+    {
+      "id": "wall_mounted_screen",
+      "category": "wall_mounted_screen",
+      "shape": "screen",
+      "size": [
+        1.23,
+        0.14,
+        0.63
+      ],
+      "position": [
+        -2.18,
+        0.73,
+        1.14
+      ],
+      "yaw": -90,
+      "color": "dark",
+      "sides": [
+        "front"
+      ],
+      "mount": "wall",
+      "action": "press"
+    },
+    {
+      "id": "media_console",
+      "category": "media_console",
+      "shape": "cabinet",
+      "size": [
+        1.25,
+        0.38,
+        0.47
+      ],
+      "position": [
+        -2.385,
+        0.46,
+        0
+      ],
+      "yaw": -90,
+      "color": "wood",
+      "sides": [],
+      "mount": "ground"
+    },
+    {
+      "id": "low_bookcase",
+      "category": "low_bookcase",
+      "shape": "shelf",
+      "size": [
+        0.9,
+        0.31,
+        1.11
+      ],
+      "position": [
+        -4.82,
+        2.38,
+        0
+      ],
+      "yaw": 0,
+      "color": "wood",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground",
+      "levels": [
+        0.33,
+        0.67
+      ]
+    },
+    {
+      "id": "lounge_1_books_1",
+      "category": "lounge_1_books_1",
+      "shape": "box",
+      "size": [
+        0.135,
+        0.137,
+        0.178
+      ],
+      "position": [
+        -5.12,
+        2.37,
+        0.33
+      ],
+      "yaw": 0,
+      "color": "blue",
+      "sides": [],
+      "mount": "object",
+      "parent": "low_bookcase"
+    },
+    {
+      "id": "lounge_1_box_2",
+      "category": "lounge_1_box_2",
+      "shape": "box",
+      "size": [
+        0.13,
+        0.158,
+        0.09
+      ],
+      "position": [
+        -4.94,
+        2.37,
+        0.33
+      ],
+      "yaw": 0,
+      "color": "accent",
+      "sides": [],
+      "mount": "object",
+      "parent": "low_bookcase"
+    },
+    {
+      "id": "lounge_1_pot_3",
+      "category": "lounge_1_pot_3",
+      "shape": "cylinder",
+      "size": [
+        0.105,
+        0.105,
+        0.132
+      ],
+      "position": [
+        -4.73,
+        2.37,
+        0.33
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "low_bookcase"
+    },
+    {
+      "id": "lounge_1_journal_4",
+      "category": "lounge_1_journal_4",
+      "shape": "box",
+      "size": [
+        0.146,
+        0.173,
+        0.052
+      ],
+      "position": [
+        -4.53,
+        2.37,
+        0.33
+      ],
+      "yaw": 0,
+      "color": "teal",
+      "sides": [],
+      "mount": "object",
+      "parent": "low_bookcase"
+    },
+    {
+      "id": "lounge_2_box_1",
+      "category": "lounge_2_box_1",
+      "shape": "box",
+      "size": [
+        0.13,
+        0.158,
+        0.09
+      ],
+      "position": [
+        -5.12,
+        2.37,
+        0.67
+      ],
+      "yaw": 0,
+      "color": "accent",
+      "sides": [],
+      "mount": "object",
+      "parent": "low_bookcase"
+    },
+    {
+      "id": "lounge_2_pot_2",
+      "category": "lounge_2_pot_2",
+      "shape": "cylinder",
+      "size": [
+        0.105,
+        0.105,
+        0.132
+      ],
+      "position": [
+        -4.94,
+        2.37,
+        0.67
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "low_bookcase"
+    },
+    {
+      "id": "lounge_2_journal_3",
+      "category": "lounge_2_journal_3",
+      "shape": "box",
+      "size": [
+        0.146,
+        0.173,
+        0.052
+      ],
+      "position": [
+        -4.73,
+        2.37,
+        0.67
+      ],
+      "yaw": 0,
+      "color": "teal",
+      "sides": [],
+      "mount": "object",
+      "parent": "low_bookcase"
+    },
+    {
+      "id": "lounge_2_books_4",
+      "category": "lounge_2_books_4",
+      "shape": "box",
+      "size": [
+        0.135,
+        0.137,
+        0.178
+      ],
+      "position": [
+        -4.53,
+        2.37,
+        0.67
+      ],
+      "yaw": 0,
+      "color": "blue",
+      "sides": [],
+      "mount": "object",
+      "parent": "low_bookcase"
+    },
+    {
+      "id": "window_plant",
+      "category": "window_plant",
+      "shape": "plant",
+      "size": [
+        0.43,
+        0.43,
+        0.93
+      ],
+      "position": [
+        -3.92,
+        2.26,
+        0
+      ],
+      "yaw": 0,
+      "color": "accent",
+      "sides": [],
+      "mount": "ground"
+    },
+    {
+      "id": "reading_lamp",
+      "category": "reading_lamp",
+      "shape": "lamp",
+      "size": [
+        0.3,
+        0.3,
+        1.43
+      ],
+      "position": [
+        -6.03,
+        2.27,
+        0
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "ground"
+    },
+    {
+      "id": "extendable_dining_table",
+      "category": "extendable_dining_table",
+      "shape": "table",
+      "size": [
+        1.66,
+        0.81,
+        0.74
+      ],
+      "position": [
+        0.13,
+        0.73,
+        0
+      ],
+      "yaw": 0,
+      "color": "wood",
+      "sides": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "dining_chair_1",
+      "category": "dining_chair_1",
+      "shape": "chair",
+      "size": [
+        0.42,
+        0.45,
+        0.85
+      ],
+      "position": [
+        -0.25,
+        0.03,
+        0
+      ],
+      "yaw": 180,
+      "color": "teal",
+      "sides": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "dining_chair_2",
+      "category": "dining_chair_2",
+      "shape": "chair",
+      "size": [
+        0.42,
+        0.45,
+        0.85
+      ],
+      "position": [
+        0.53,
+        0.03,
+        0
+      ],
+      "yaw": 180,
+      "color": "teal",
+      "sides": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "dining_chair_3",
+      "category": "dining_chair_3",
+      "shape": "chair",
+      "size": [
+        0.42,
+        0.45,
+        0.85
+      ],
+      "position": [
+        -0.25,
+        1.45,
+        0
+      ],
+      "yaw": 0,
+      "color": "teal",
+      "sides": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "dining_chair_4",
+      "category": "dining_chair_4",
+      "shape": "chair",
+      "size": [
+        0.42,
+        0.45,
+        0.85
+      ],
+      "position": [
+        0.53,
+        1.45,
+        0
+      ],
+      "yaw": 0,
+      "color": "teal",
+      "sides": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "dining_chair_5",
+      "category": "dining_chair_5",
+      "shape": "chair",
+      "size": [
+        0.42,
+        0.45,
+        0.85
+      ],
+      "position": [
+        -1.03,
+        0.74,
+        0
+      ],
+      "yaw": 90,
+      "color": "teal",
+      "sides": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "dining_chair_6",
+      "category": "dining_chair_6",
+      "shape": "chair",
+      "size": [
+        0.42,
+        0.45,
+        0.85
+      ],
+      "position": [
+        1.2,
+        0.74,
+        0
+      ],
+      "yaw": -90,
+      "color": "teal",
+      "sides": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "place_setting_1",
+      "category": "place_setting_1",
+      "shape": "cylinder",
+      "size": [
+        0.23,
+        0.23,
+        0.024
+      ],
+      "position": [
+        -0.37,
+        0.5599999999999999,
+        0.74
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "extendable_dining_table"
+    },
+    {
+      "id": "place_setting_2",
+      "category": "place_setting_2",
+      "shape": "cylinder",
+      "size": [
+        0.23,
+        0.23,
+        0.024
+      ],
+      "position": [
+        0.13,
+        0.5599999999999999,
+        0.74
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "extendable_dining_table"
+    },
+    {
+      "id": "place_setting_3",
+      "category": "place_setting_3",
+      "shape": "cylinder",
+      "size": [
+        0.23,
+        0.23,
+        0.024
+      ],
+      "position": [
+        0.63,
+        0.5599999999999999,
+        0.74
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "extendable_dining_table"
+    },
+    {
+      "id": "dining_vase",
+      "category": "dining_vase",
+      "shape": "cylinder",
+      "size": [
+        0.12,
+        0.12,
+        0.18
+      ],
+      "position": [
+        0.39,
+        0.73,
+        0.74
+      ],
+      "yaw": 0,
+      "color": "neutral",
+      "sides": [],
+      "mount": "object",
+      "parent": "extendable_dining_table"
+    },
+    {
+      "id": "dining_sideboard",
+      "category": "dining_sideboard",
+      "shape": "cabinet",
+      "size": [
+        1.23,
+        0.52,
+        0.87
+      ],
+      "position": [
+        -1.18,
+        2.28,
+        0
+      ],
+      "yaw": 0,
+      "color": "wood",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground",
+      "action": "slide"
+    },
+    {
+      "id": "drinking_glass_1",
+      "category": "drinking_glass_1",
+      "shape": "cylinder",
+      "size": [
+        0.09,
+        0.09,
+        0.115
+      ],
+      "position": [
+        -1.5499999999999998,
+        2.25,
+        0.87
+      ],
+      "yaw": 0,
+      "color": "blue",
+      "sides": [],
+      "mount": "object",
+      "parent": "dining_sideboard"
+    },
+    {
+      "id": "drinking_glass_2",
+      "category": "drinking_glass_2",
+      "shape": "cylinder",
+      "size": [
+        0.09,
+        0.09,
+        0.115
+      ],
+      "position": [
+        -1.3599999999999999,
+        2.25,
+        0.87
+      ],
+      "yaw": 0,
+      "color": "blue",
+      "sides": [],
+      "mount": "object",
+      "parent": "dining_sideboard"
+    },
+    {
+      "id": "drinking_glass_3",
+      "category": "drinking_glass_3",
+      "shape": "cylinder",
+      "size": [
+        0.09,
+        0.09,
+        0.115
+      ],
+      "position": [
+        -1.13,
+        2.25,
+        0.87
+      ],
+      "yaw": 0,
+      "color": "blue",
+      "sides": [],
+      "mount": "object",
+      "parent": "dining_sideboard"
+    },
+    {
+      "id": "drinking_glass_4",
+      "category": "drinking_glass_4",
+      "shape": "cylinder",
+      "size": [
+        0.09,
+        0.09,
+        0.115
+      ],
+      "position": [
+        -0.8999999999999999,
+        2.25,
+        0.87
+      ],
+      "yaw": 0,
+      "color": "blue",
+      "sides": [],
+      "mount": "object",
+      "parent": "dining_sideboard"
+    },
+    {
+      "id": "bar_cart",
+      "category": "bar_cart",
+      "shape": "table",
+      "size": [
+        0.55,
+        0.44,
+        0.76
+      ],
+      "position": [
+        1.56,
+        2.23,
+        0
+      ],
+      "yaw": 0,
+      "color": "dark",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "bar_bottle",
+      "category": "bar_bottle",
+      "shape": "cylinder",
+      "size": [
+        0.12,
+        0.12,
+        0.25
+      ],
+      "position": [
+        1.4300000000000002,
+        2.23,
+        0.76
+      ],
+      "yaw": 0,
+      "color": "green",
+      "sides": [],
+      "mount": "object",
+      "parent": "bar_cart"
+    },
+    {
+      "id": "bar_pitcher",
+      "category": "bar_pitcher",
+      "shape": "cylinder",
+      "size": [
+        0.16,
+        0.16,
+        0.19
+      ],
+      "position": [
+        1.6800000000000002,
+        2.23,
+        0.76
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "bar_cart"
+    },
+    {
+      "id": "wall_sconce_1",
+      "category": "wall_sconce_1",
+      "shape": "lamp",
+      "size": [
+        0.16,
+        0.16,
+        0.28
+      ],
+      "position": [
+        -0.73,
+        2.52,
+        1.8
+      ],
+      "yaw": 0,
+      "color": "neutral",
+      "sides": [],
+      "mount": "wall"
+    },
+    {
+      "id": "wall_sconce_2",
+      "category": "wall_sconce_2",
+      "shape": "lamp",
+      "size": [
+        0.16,
+        0.16,
+        0.28
+      ],
+      "position": [
+        0.88,
+        2.52,
+        1.8
+      ],
+      "yaw": 0,
+      "color": "neutral",
+      "sides": [],
+      "mount": "wall"
+    },
+    {
+      "id": "counter_module_1",
+      "category": "counter_module_1",
+      "shape": "cabinet",
+      "size": [
+        0.77,
+        0.6,
+        0.89
+      ],
+      "position": [
+        2.65,
+        2.26,
+        0
+      ],
+      "yaw": 0,
+      "color": "teal",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "kitchen_sink",
+      "category": "kitchen_sink",
+      "shape": "tub",
+      "size": [
+        0.5,
+        0.42,
+        0.16
+      ],
+      "position": [
+        2.65,
+        2.2399999999999998,
+        0.89
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "counter_module_1"
+    },
+    {
+      "id": "counter_module_2",
+      "category": "counter_module_2",
+      "shape": "cabinet",
+      "size": [
+        0.77,
+        0.6,
+        0.89
+      ],
+      "position": [
+        3.46,
+        2.26,
+        0
+      ],
+      "yaw": 0,
+      "color": "neutral",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground",
+      "action": "slide"
+    },
+    {
+      "id": "counter_module_3",
+      "category": "counter_module_3",
+      "shape": "cabinet",
+      "size": [
+        0.77,
+        0.6,
+        0.89
+      ],
+      "position": [
+        4.27,
+        2.26,
+        0
+      ],
+      "yaw": 0,
+      "color": "teal",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "cutting_board",
+      "category": "cutting_board",
+      "shape": "box",
+      "size": [
+        0.35,
+        0.23,
+        0.026
+      ],
+      "position": [
+        4.1899999999999995,
+        2.2399999999999998,
+        0.89
+      ],
+      "yaw": 0,
+      "color": "wood",
+      "sides": [],
+      "mount": "object",
+      "parent": "counter_module_3"
+    },
+    {
+      "id": "oil_bottle",
+      "category": "oil_bottle",
+      "shape": "cylinder",
+      "size": [
+        0.08,
+        0.08,
+        0.19
+      ],
+      "position": [
+        4.51,
+        2.36,
+        0.89
+      ],
+      "yaw": 0,
+      "color": "accent",
+      "sides": [],
+      "mount": "object",
+      "parent": "counter_module_3"
+    },
+    {
+      "id": "counter_module_4",
+      "category": "counter_module_4",
+      "shape": "cabinet",
+      "size": [
+        0.77,
+        0.6,
+        0.89
+      ],
+      "position": [
+        5.08,
+        2.26,
+        0
+      ],
+      "yaw": 0,
+      "color": "neutral",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "coffee_machine",
+      "category": "coffee_machine",
+      "shape": "appliance",
+      "size": [
+        0.28,
+        0.28,
+        0.34
+      ],
+      "position": [
+        5.2,
+        2.155,
+        0.89
+      ],
+      "yaw": 0,
+      "color": "dark",
+      "sides": [],
+      "mount": "object",
+      "action": "press",
+      "parent": "counter_module_4"
+    },
+    {
+      "id": "wine_cooler",
+      "category": "wine_cooler",
+      "shape": "appliance",
+      "size": [
+        0.6,
+        0.62,
+        1.11
+      ],
+      "position": [
+        5.85,
+        2.25,
+        0
+      ],
+      "yaw": 0,
+      "color": "dark",
+      "sides": [
+        "front"
+      ],
+      "mount": "ground",
+      "action": "hinge"
+    },
+    {
+      "id": "bar_island",
+      "category": "bar_island",
+      "shape": "table",
+      "size": [
+        2.76,
+        0.73,
+        0.95
+      ],
+      "position": [
+        4.4,
+        0.62,
+        0
+      ],
+      "yaw": 0,
+      "color": "wood",
+      "sides": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "charcuterie_board",
+      "category": "charcuterie_board",
+      "shape": "box",
+      "size": [
+        0.4,
+        0.26,
+        0.026
+      ],
+      "position": [
+        4.0200000000000005,
+        0.67,
+        0.95
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "bar_island"
+    },
+    {
+      "id": "island_plate_1",
+      "category": "island_plate_1",
+      "shape": "cylinder",
+      "size": [
+        0.21,
+        0.21,
+        0.024
+      ],
+      "position": [
+        4.5600000000000005,
+        0.69,
+        0.95
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "bar_island"
+    },
+    {
+      "id": "island_plate_2",
+      "category": "island_plate_2",
+      "shape": "cylinder",
+      "size": [
+        0.21,
+        0.21,
+        0.024
+      ],
+      "position": [
+        4.9,
+        0.69,
+        0.95
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "bar_island"
+    },
+    {
+      "id": "bar_stool_1",
+      "category": "bar_stool_1",
+      "shape": "chair",
+      "size": [
+        0.37,
+        0.39,
+        1.08
+      ],
+      "position": [
+        3.43,
+        -0.095,
+        0
+      ],
+      "yaw": 180,
+      "color": "accent",
+      "sides": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "bar_stool_2",
+      "category": "bar_stool_2",
+      "shape": "chair",
+      "size": [
+        0.37,
+        0.39,
+        1.08
+      ],
+      "position": [
+        4.04,
+        -0.095,
+        0
+      ],
+      "yaw": 180,
+      "color": "accent",
+      "sides": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "bar_stool_3",
+      "category": "bar_stool_3",
+      "shape": "chair",
+      "size": [
+        0.37,
+        0.39,
+        1.08
+      ],
+      "position": [
+        4.66,
+        -0.095,
+        0
+      ],
+      "yaw": 180,
+      "color": "accent",
+      "sides": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "bar_stool_4",
+      "category": "bar_stool_4",
+      "shape": "chair",
+      "size": [
+        0.37,
+        0.39,
+        1.08
+      ],
+      "position": [
+        5.27,
+        -0.095,
+        0
+      ],
+      "yaw": 180,
+      "color": "accent",
+      "sides": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "lounge_reading_chair",
+      "category": "lounge_reading_chair",
+      "shape": "chair",
+      "size": [
+        0.67,
+        0.64,
+        0.95
+      ],
+      "position": [
+        -5.5,
+        -1.38,
+        0
+      ],
+      "yaw": 156,
+      "color": "teal",
+      "sides": [
+        "front",
+        "left",
+        "right"
+      ],
+      "mount": "ground"
+    },
+    {
+      "id": "place_setting_4",
+      "category": "place_setting_4",
+      "shape": "cylinder",
+      "size": [
+        0.23,
+        0.23,
+        0.024
+      ],
+      "position": [
+        -0.37,
+        0.9,
+        0.74
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "extendable_dining_table"
+    },
+    {
+      "id": "place_setting_5",
+      "category": "place_setting_5",
+      "shape": "cylinder",
+      "size": [
+        0.23,
+        0.23,
+        0.024
+      ],
+      "position": [
+        0.13,
+        0.9,
+        0.74
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "extendable_dining_table"
+    },
+    {
+      "id": "place_setting_6",
+      "category": "place_setting_6",
+      "shape": "cylinder",
+      "size": [
+        0.23,
+        0.23,
+        0.024
+      ],
+      "position": [
+        0.63,
+        0.9,
+        0.74
+      ],
+      "yaw": 0,
+      "color": "light",
+      "sides": [],
+      "mount": "object",
+      "parent": "extendable_dining_table"
+    }
+  ]
+}
